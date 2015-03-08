@@ -5,7 +5,7 @@ The **install** command specifies a package to install and takes the following p
 - **directory**, or **-d** is required and sets the directory where the application is going to be installed
 - **configuration**, or **-c** is required and specifies the configuration to use when installing the application
 - **repository**, or **-r** is required and specifies the repository containing the package to install ( this can be a nuget gallery or a directory)
-- **parameters**, or **-p** is required and specifies  the parameters to pass to the install scriptss if there is any
+- **parameters**, or **-p** is required and specifies  the parameters to pass to the install scripts if there is any
 
 An example command line can be
 
