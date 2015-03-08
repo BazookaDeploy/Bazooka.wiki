@@ -9,7 +9,8 @@ The **install** command specifies a package to install and takes the following p
 
 An example command line can be
 
-    Bazooka.CLI.exe -a YourApp
+    Bazooka.CLI.exe install
+                    -a YourApp
                     -v 1.0.0
                     -d C:\test
                     -c Test
