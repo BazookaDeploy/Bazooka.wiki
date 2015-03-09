@@ -2,7 +2,7 @@ The bazooka commandline client is useful as a first step to understand how the d
 
 The client has many options:
 
-- install
-- uninstall
-- blast
-- update
+- [install](Install-Command)
+- [uninstall](Uninstall-Command)
+- [blast](Blast-Command)
+- [update](Update-Command)
